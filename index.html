@@ -355,6 +355,19 @@ footer a{color:var(--sky-deep)}
 .yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(220,0,0,.9);display:grid;place-items:center;transition:transform .2s}
 .yt-thumb:hover .yt-play{transform:translate(-50%,-50%) scale(1.1)}
 .sf-card .card-top .access.public{white-space:nowrap}
+/* Meet the Leaders */
+.leader{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:start}
+.leader img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+.leader-lead{grid-template-columns:180px 1fr;padding:28px;gap:28px}
+.leader-lead img{width:180px;height:180px}
+.leader h3{font-size:1.25rem}
+.leader-role{margin:4px 0 0;font-family:var(--mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-text)}
+.leader p{margin:0;color:var(--muted)}
+.leader-mission{margin:0;padding:14px 16px;border-left:4px solid var(--gold);background:var(--bg);border-radius:0 10px 10px 0;font-family:var(--serif);font-size:1.05rem;color:var(--ink)}
+.leader-label{display:block;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text);margin-bottom:4px}
+.leader-in{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);color:var(--sky-deep);font-family:var(--display);font-weight:600;font-size:.88rem;text-decoration:none}
+.leader-in:hover{background:var(--sky-soft)}
+@media (max-width:640px){.leader,.leader-lead{grid-template-columns:1fr;justify-items:start}.leader-lead img{width:140px;height:140px}}
 </style>
 </head>
 <body>
@@ -391,6 +404,7 @@ footer a{color:var(--sky-deep)}
         <div class="row" style="justify-content:center">
           <a class="btn primary" href="#students">Join as a student</a>
           <a class="btn ghost" href="#partners">Partner with us</a>
+          <a class="btn ghost" href="#mentors">Apply to be a mentor</a>
         </div>
         <div class="pillars"><span>Connect</span><span>Innovate</span><span>Launch</span></div>
       </div>
@@ -466,6 +480,38 @@ footer a{color:var(--sky-deep)}
             <button class="arrow" id="next" type="button" aria-label="Next video"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+  <section id="leaders">
+    <div class="wrap stack" style="gap:28px">
+      <div class="sec-head"><div class="stack" style="gap:8px"><span class="eyebrow">Leadership</span><h2>Meet the Leaders</h2></div></div>
+      <article class="leader leader-lead">
+        <img src="leaders/rob-valli.jpg" alt="Rob Valli" width="480" height="480" loading="lazy">
+        <div class="stack" style="gap:12px">
+          <div><h3>Rob Valli</h3><p class="leader-role">[Title, e.g. Founder and Executive Director] <span class="wip">WIP</span></p></div>
+          <p>[About me: a short bio covering Rob's background, experience, and what led to founding SVWB. Two to four sentences.] <span class="wip">WIP</span></p>
+          <blockquote class="leader-mission"><span class="leader-label">Mission statement</span>[Our mission: one or two sentences on why SVWB exists and who it serves.] <span class="wip">WIP</span></blockquote>
+          <a class="leader-in" href="https://www.linkedin.com/in/robvalli/" target="_blank" rel="noopener" aria-label="Rob Valli on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v4.9h-4z"/></svg><span>LinkedIn</span></a>
+        </div>
+      </article>
+      <div class="grid2">
+        <article class="leader">
+          <img src="leaders/adi-agarwal.jpg" alt="Adi Agarwal" width="480" height="480" loading="lazy">
+          <div class="stack" style="gap:10px">
+            <div><h3>Adi Agarwal</h3><p class="leader-role">[Title] <span class="wip">WIP</span></p></div>
+            <p>[About me: a short bio covering Adi's background and role at SVWB. Two to three sentences.] <span class="wip">WIP</span></p>
+            <a class="leader-in" href="https://www.linkedin.com/in/aditya-adi-agarwal/" target="_blank" rel="noopener" aria-label="Adi Agarwal on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v4.9h-4z"/></svg><span>LinkedIn</span></a>
+          </div>
+        </article>
+        <article class="leader">
+          <img src="leaders/dhritvan-doddapaneni.jpg" alt="Dhritvan Sai Doddapaneni" width="480" height="480" loading="lazy">
+          <div class="stack" style="gap:10px">
+            <div><h3>Dhritvan Sai Doddapaneni</h3><p class="leader-role">[Title] <span class="wip">WIP</span></p></div>
+            <p>[About me: a short bio covering Dhritvan's background and role at SVWB. Two to three sentences.] <span class="wip">WIP</span></p>
+            <a class="leader-in" href="https://www.linkedin.com/in/dhritvan-doddapaneni/" target="_blank" rel="noopener" aria-label="Dhritvan Sai Doddapaneni on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v4.9h-4z"/></svg><span>LinkedIn</span></a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -611,6 +657,28 @@ footer a{color:var(--sky-deep)}
       <details><summary>Who sees my information?</summary><p>Only SVWB staff. Any numbers we share publicly are anonymous group totals. Recruiters see your profile only if you join the talent pool.</p></details>
     </div>
   </section>
+  <section class="band" id="mentors">
+    <div class="wrap stack" style="gap:20px">
+      <div class="sec-head"><div class="stack" style="gap:8px"><span class="eyebrow">Mentors</span><h2>Share what you know</h2></div></div>
+      <div class="card sf-card" id="mentor-form">
+        <div class="card-top"><div class="stack" style="gap:4px"><h3>Become a mentor</h3><p>Guide a student team through a real project, a few hours a month. Tell us who you are and we'll follow up by email.</p></div><span class="access public">Mentors</span></div>
+        <form class="sf-form" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&amp;orgId=00Dfj00000kkucb" method="POST">
+          <input type="hidden" name="oid" value="00Dfj00000kkucb">
+          <input type="hidden" name="retURL" value="https://rias08.github.io/svwb-website/#thanks">
+          <input type="hidden" name="lead_source" value="Web">
+          <div class="sf-grid">
+            <label class="sf-field"><span>First name</span><input id="mt_first_name" name="first_name" type="text" maxlength="40" autocomplete="given-name" required></label>
+            <label class="sf-field"><span>Last name</span><input id="mt_last_name" name="last_name" type="text" maxlength="80" autocomplete="family-name" required></label>
+            <label class="sf-field"><span>Email</span><input id="mt_email" name="email" type="email" maxlength="80" autocomplete="email" required></label>
+            <label class="sf-field"><span>Company</span><input id="mt_company" name="company" type="text" maxlength="40" autocomplete="organization" required></label>
+            <label class="sf-field"><span>Country</span><select id="mt_country" name="country_code" autocomplete="country"><option value="">Select a country</option></select></label>
+            <label class="sf-field" id="mt_state_wrap" hidden><span>State / province</span><select id="mt_state" name="state_code"><option value="">Select one</option></select></label>
+          </div>
+          <div class="row" style="gap:12px;align-items:center"><button class="btn primary" type="submit" name="submit">Apply to mentor</button><span class="note">Sent securely to SVWB's Salesforce.</span></div>
+        </form>
+      </div>
+    </div>
+  </section>
 </div>
 
 <!-- ================= PARTNERS ================= -->
@@ -663,28 +731,6 @@ footer a{color:var(--sky-deep)}
     </div>
   </section>
 
-  <section class="band" id="mentors">
-    <div class="wrap stack" style="gap:20px">
-      <div class="sec-head"><div class="stack" style="gap:8px"><span class="eyebrow">Mentors</span><h2>Share what you know</h2></div></div>
-      <div class="card sf-card" id="mentor-form">
-        <div class="card-top"><div class="stack" style="gap:4px"><h3>Become a mentor</h3><p>Guide a student team through a real project, a few hours a month. Tell us who you are and we'll follow up by email.</p></div><span class="access public">Mentors</span></div>
-        <form class="sf-form" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&amp;orgId=00Dfj00000kkucb" method="POST">
-          <input type="hidden" name="oid" value="00Dfj00000kkucb">
-          <input type="hidden" name="retURL" value="https://rias08.github.io/svwb-website/#thanks">
-          <input type="hidden" name="lead_source" value="Web">
-          <div class="sf-grid">
-            <label class="sf-field"><span>First name</span><input id="mt_first_name" name="first_name" type="text" maxlength="40" autocomplete="given-name" required></label>
-            <label class="sf-field"><span>Last name</span><input id="mt_last_name" name="last_name" type="text" maxlength="80" autocomplete="family-name" required></label>
-            <label class="sf-field"><span>Email</span><input id="mt_email" name="email" type="email" maxlength="80" autocomplete="email" required></label>
-            <label class="sf-field"><span>Company</span><input id="mt_company" name="company" type="text" maxlength="40" autocomplete="organization" required></label>
-            <label class="sf-field"><span>Country</span><select id="mt_country" name="country_code" autocomplete="country"><option value="">Select a country</option></select></label>
-            <label class="sf-field" id="mt_state_wrap" hidden><span>State / province</span><select id="mt_state" name="state_code"><option value="">Select one</option></select></label>
-          </div>
-          <div class="row" style="gap:12px;align-items:center"><button class="btn primary" type="submit" name="submit">Apply to mentor</button><span class="note">Sent securely to SVWB's Salesforce.</span></div>
-        </form>
-      </div>
-    </div>
-  </section>
   <section>
     <div class="wrap stack" style="gap:20px">
       <h2>Partner questions</h2>

@@ -343,6 +343,18 @@ footer a{color:var(--sky-deep)}
 .thanks{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:30;width:min(520px,calc(100% - 32px));background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;padding:14px 16px;box-shadow:0 14px 30px rgba(4,7,22,.25);display:flex;gap:12px;align-items:flex-start}
 .thanks strong{font-family:var(--display)}
 .thanks button{margin-left:auto;background:none;border:0;color:var(--muted);font-size:1.3rem;line-height:1;cursor:pointer;min-width:32px;min-height:32px}
+/* footer links */
+.foot-grid{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot-links a{color:var(--ink);font-family:var(--display);font-weight:600;font-size:.9rem;text-decoration:none}
+.foot-links a:hover{color:var(--sky-deep);text-decoration:underline}
+.foot-legal{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+/* video thumbnails that load the player on click */
+.yt-thumb{position:absolute;inset:0;z-index:2;border:0;padding:0;margin:0;background:var(--deep);cursor:pointer;display:block}
+.yt-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(220,0,0,.9);display:grid;place-items:center;transition:transform .2s}
+.yt-thumb:hover .yt-play{transform:translate(-50%,-50%) scale(1.1)}
+.sf-card .card-top .access.public{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -359,7 +371,6 @@ footer a{color:var(--sky-deep)}
         <li><a href="#students" data-view="students">Students</a></li>
         <li><a href="#partners" data-view="partners">Partners</a></li>
         <li><a href="#recruiting" data-view="recruiting">Recruiting</a></li>
-        <li><a href="#dashboard" data-view="dashboard">Data access</a></li>
         <li><a href="#donate" data-view="donate" class="nav-donate">Donate</a></li>
       </ul>
     </nav>
@@ -443,7 +454,8 @@ footer a{color:var(--sky-deep)}
   <section class="band" id="videos">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Latest videos</h2>
+        <span class="eyebrow">Since 2013</span>
+        <h2>Conference highlights, 2013–2019</h2>
       </div>
       <div class="carousel" aria-roledescription="carousel" aria-label="Videos, newest to oldest">
         <div class="track" id="track" tabindex="0"></div>
@@ -650,6 +662,39 @@ footer a{color:var(--sky-deep)}
       </div>
     </div>
   </section>
+
+  <section class="band" id="mentors">
+    <div class="wrap stack" style="gap:20px">
+      <div class="sec-head"><div class="stack" style="gap:8px"><span class="eyebrow">Mentors</span><h2>Share what you know</h2></div></div>
+      <div class="card sf-card" id="mentor-form">
+        <div class="card-top"><div class="stack" style="gap:4px"><h3>Become a mentor</h3><p>Guide a student team through a real project, a few hours a month. Tell us who you are and we'll follow up by email.</p></div><span class="access public">Mentors</span></div>
+        <form class="sf-form" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&amp;orgId=00Dfj00000kkucb" method="POST">
+          <input type="hidden" name="oid" value="00Dfj00000kkucb">
+          <input type="hidden" name="retURL" value="https://rias08.github.io/svwb-website/#thanks">
+          <input type="hidden" name="lead_source" value="Web">
+          <div class="sf-grid">
+            <label class="sf-field"><span>First name</span><input id="mt_first_name" name="first_name" type="text" maxlength="40" autocomplete="given-name" required></label>
+            <label class="sf-field"><span>Last name</span><input id="mt_last_name" name="last_name" type="text" maxlength="80" autocomplete="family-name" required></label>
+            <label class="sf-field"><span>Email</span><input id="mt_email" name="email" type="email" maxlength="80" autocomplete="email" required></label>
+            <label class="sf-field"><span>Company</span><input id="mt_company" name="company" type="text" maxlength="40" autocomplete="organization" required></label>
+            <label class="sf-field"><span>Country</span><select id="mt_country" name="country_code" autocomplete="country"><option value="">Select a country</option></select></label>
+            <label class="sf-field" id="mt_state_wrap" hidden><span>State / province</span><select id="mt_state" name="state_code"><option value="">Select one</option></select></label>
+          </div>
+          <div class="row" style="gap:12px;align-items:center"><button class="btn primary" type="submit" name="submit">Apply to mentor</button><span class="note">Sent securely to SVWB's Salesforce.</span></div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap stack" style="gap:20px">
+      <h2>Partner questions</h2>
+      <div class="faq">
+        <details><summary>Who owns the work the team produces?</summary><p>We agree on this with each partner before the project starts and put it in a short partner agreement. <span class="wip">Wording to be confirmed</span></p></details>
+        <details><summary>Will students sign an NDA?</summary><p>Yes, if your project needs one. Tell us when you reach out and we'll arrange it before the team sees any confidential material. <span class="wip">Wording to be confirmed</span></p></details>
+        <details><summary>Does it cost anything?</summary><p>Tell us about your project and we'll walk you through how partnerships work. <span class="wip">Wording to be confirmed</span></p></details>
+      </div>
+    </div>
+  </section>
 </div>
 
 <!-- ================= RECRUITING ================= -->
@@ -737,7 +782,7 @@ footer a{color:var(--sky-deep)}
     <svg class="sunset" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80 C 300 10, 900 10, 1200 80 Z" style="fill:var(--gold)" opacity=".18"/><path d="M0 80 C 350 35, 850 35, 1200 80 Z" style="fill:var(--sky)" opacity=".14"/></svg>
     <div class="wrap stack" style="gap:28px">
         <div class="card span12 sf-card" id="dashboard-access">
-          <div class="card-top"><div class="stack" style="gap:4px"><h3>Request dashboard access</h3><p>Partners, recruiters, and sponsors can ask for access to the full dashboard, including staff-only data. We'll follow up by email.</p></div><span class="access restricted">Staff only</span></div>
+          <div class="card-top"><div class="stack" style="gap:4px"><h3>Request impact data</h3><p>Partners, recruiters, and sponsors can ask for our impact reports. We share anonymous group totals only, never individual student information. We'll follow up by email.</p></div><span class="access public">Totals only</span></div>
           <form class="sf-form" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&amp;orgId=00Dfj00000kkucb" method="POST">
             <input type="hidden" name="oid" value="00Dfj00000kkucb">
             <input type="hidden" name="retURL" value="https://rias08.github.io/svwb-website/#thanks">
@@ -796,12 +841,24 @@ footer a{color:var(--sky-deep)}
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap foot-grid">
     <div class="foot-brand">
       <a class="foot-logo" href="#home" aria-label="Silicon Valley Without Borders, home"><img src="logo.png" alt="Silicon Valley Without Borders"></a>
       <span>TALENT has no borders, Neither do WE!</span>
     </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#students">Students</a>
+      <a href="#partners">Partners</a>
+      <a href="#mentors">Become a mentor</a>
+      <a href="#recruiting">Recruiting</a>
+      <a href="#dashboard">Impact data</a>
+      <a href="#donate">Donate</a>
+    </nav>
     <a class="yt" href="https://www.youtube.com/@internationalconsultingnet7527" target="_blank" rel="noopener" aria-label="SVWB on YouTube" title="SVWB on YouTube"><svg viewBox="0 0 28 20" width="44" height="32" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" style="fill:var(--a-panel)"/></svg></a>
+  </div>
+  <div class="wrap foot-legal">
+    <span>© <span id="year">2026</span> Silicon Valley Without Borders. A nonprofit organization.</span>
+    <span>Contact: <span class="wip">coming soon</span></span>
   </div>
 </footer>
 
@@ -884,7 +941,7 @@ document.addEventListener("click", e => {
   const a = e.target.closest('a[href^="#"]');
   if (!a) return;
   const id = a.getAttribute("href").slice(1);
-  if (goTo(id, true)) { e.preventDefault(); closeMenu(); try { history.replaceState(null, "", "#" + id); } catch (_) {} }
+  if (goTo(id, true)) { e.preventDefault(); closeMenu(); if (location.hash !== "#" + id) { try { history.pushState(null, "", "#" + id); } catch (_) {} } }
 });
 /* thank-you message when Salesforce sends someone back after a form */
 const startId = (location.hash || "#home").slice(1);
@@ -898,6 +955,12 @@ if (startId === "thanks") {
   document.body.appendChild(t);
   setTimeout(() => t.remove(), 9000);
 } else if (!goTo(startId)) show("home");
+document.getElementById("year").textContent = new Date().getFullYear();
+/* follow the browser's Back and Forward buttons */
+window.addEventListener("hashchange", () => {
+  const id = (location.hash || "#home").slice(1);
+  if (!goTo(id)) show("home");
+});
 
 /* carousel: embedded YouTube players */
 const ytId = u => { const m = (u || "").match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/); return m ? m[1] : ""; };
@@ -908,8 +971,12 @@ VIDEOS.forEach((v, i) => {
   s.setAttribute("aria-label", `Video ${i + 1} of ${VIDEOS.length}`);
   const label = i === 0 ? "Newest" : i === VIDEOS.length - 1 ? "Oldest" : `#${i + 1}`;
   const id = ytId(v.url);
-  s.innerHTML = `<div class="video">${id ? `<iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${v.title}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>` : '<span class="wip" style="position:absolute;top:12px;right:12px;z-index:3">WIP</span>'}<span class="tag">${label}</span></div><div class="slide-foot"><h3>${v.title}</h3><button class="arrow enlarge" type="button" aria-label="Play ${v.title} larger"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></button></div>`;
+  s.innerHTML = `<div class="video">${id ? `<button class="yt-thumb" type="button" aria-label="Play ${v.title}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></button>` : '<span class="wip" style="position:absolute;top:12px;right:12px;z-index:3">WIP</span>'}<span class="tag">${label}</span></div><div class="slide-foot"><h3>${v.title}</h3><button class="arrow enlarge" type="button" aria-label="Play ${v.title} larger"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></button></div>`;
   s.querySelector(".enlarge").addEventListener("click", () => openLB(v, label));
+  const thumb = s.querySelector(".yt-thumb");
+  if (thumb) thumb.addEventListener("click", () => {
+    thumb.outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1" title="${v.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+  });
   track.appendChild(s);
   const d = document.createElement("button");
   d.className = "dot"; d.type = "button"; d.setAttribute("aria-label", `Go to video ${i + 1}`);
@@ -955,10 +1022,10 @@ const ALUMNI = [
   { name: "Alice Zhao", role: "Chapter President + Project Manager", company: "EY", sector: "Consulting" },
   { name: "Vinay Shanbagh", role: "IT Manager + Senior Consultant", company: "IBM", sector: "Industry" },
   { name: "Emil Andersson", role: "Global Manager", company: "Brightline", sector: "Industry" },
-  { name: "Alyssa Hu", role: "Senior Consultant", company: "Morgan Stanley", sector: "Industry" },
-  { name: "PJ Usak", role: "Senior Consultant", company: "Stephens Investment Banking", sector: "Industry" },
+  { name: "Alyssa Hu", role: "Senior Consultant", company: "Morgan Stanley", sector: "Finance" },
+  { name: "PJ Usak", role: "Senior Consultant", company: "Stephens Investment Banking", sector: "Finance" },
   { name: "Natalia Shafer", role: "Chapter President + Project Manager", company: "NYSE", sector: "Industry" },
-  { name: "Luc Loja", role: "Senior Consultant", company: "Vickers Venture Partners", sector: "Industry" },
+  { name: "Luc Loja", role: "Senior Consultant", company: "Vickers Venture Partners", sector: "Finance" },
   { name: "Tony Lu", role: "Chapter President + Project Manager", company: "Lenovo", sector: "Industry" },
   { name: "Cameron Rosenthal", role: "Senior Consultant", company: "SIMS Metal Management", sector: "Industry" },
   { name: "Jason Yin", role: "Project Manager", company: "Salesforce", sector: "Industry" },
@@ -968,7 +1035,7 @@ const ag = document.getElementById("alumni-grid");
 ALUMNI.forEach(a => {
   const el = document.createElement("article");
   el.className = "alum";
-  el.innerHTML = `<div class="face"><svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" style="fill:var(--a-sky)"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.8-4.4 4.3-7 8.5-7s7.7 2.6 8.5 7z"/></svg></div><strong>${a.name}</strong><span class="meta">${a.role}</span><span class="company">${a.company}</span>${a.sector ? `<span class="sector">${a.sector}</span>` : ""}`;
+  el.innerHTML = `<div class="face"><svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" style="fill:var(--a-sky)"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.8-4.4 4.3-7 8.5-7s7.7 2.6 8.5 7z"/></svg></div><strong>${a.name}</strong><span class="meta">SVWB: ${a.role}</span><span class="company">Now at ${a.company}</span>${a.sector ? `<span class="sector">${a.sector}</span>` : ""}`;
   ag.appendChild(el);
 });
 const alumPrev = document.getElementById("alumPrev"), alumNext = document.getElementById("alumNext");

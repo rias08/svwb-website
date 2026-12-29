@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Silicon Valley Without Borders</title>
-<meta name="description" content="Silicon Valley Without Borders connects students, companies, and mentors on real tech and business consulting projects.">
+<meta name="description" content="Silicon Valley Without Borders connects students, companies, and project managers on real tech and business consulting projects.">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Silicon Valley Without Borders">
-<meta property="og:description" content="Talent has no borders, neither do we. Students, companies, and mentors building real projects together.">
+<meta property="og:description" content="Talent has no borders, neither do we. Students, companies, and project managers building real projects together.">
 <meta property="og:url" content="https://rias08.github.io/svwb-website/">
 <meta property="og:image" content="https://rias08.github.io/svwb-website/logo.png">
 <meta name="twitter:card" content="summary">
@@ -214,8 +214,8 @@ dialog#lightbox::backdrop{background:rgba(4,7,22,.72)}
 .alum .sector{font-size:.78rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--sky-soft);color:var(--sky-deep)}
 /* impact counters (home) */
 .impact{padding-block:40px 0}
-.impact-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-@media (max-width:720px){.impact-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.impact-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.impact-row{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-item:first-child{grid-column:1/-1}}
 .impact-item{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 16px;text-align:center;display:flex;flex-direction:column;gap:4px}
 .impact-item .num{font-family:var(--display);font-weight:800;font-size:clamp(2rem,5vw,2.8rem);line-height:1;color:var(--sky-deep);font-variant-numeric:tabular-nums}
 .impact-item .lbl{font-family:var(--display);font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -331,6 +331,7 @@ footer a{color:var(--sky-deep)}
 .menu-btn .m-close{display:none}
 .menu-btn[aria-expanded="true"] .m-open{display:none}
 .menu-btn[aria-expanded="true"] .m-close{display:block}
+@media (min-width:761px) and (max-width:920px){.bar nav a{padding:0 9px}.bar nav ul{gap:2px}.bar{gap:10px}}
 @media (max-width:760px){
   .brand img{height:48px}
   .menu-btn{display:grid;order:2}
@@ -367,6 +368,9 @@ footer a{color:var(--sky-deep)}
 .leader-in{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);color:var(--sky-deep);font-family:var(--display);font-weight:600;font-size:.88rem;text-decoration:none}
 .leader-in:hover{background:var(--sky-soft)}
 @media (max-width:640px){.leader,.leader-lead{grid-template-columns:1fr;justify-items:start}.leader-lead img{width:140px;height:140px}}
+/* UIUC chapter icon, beside YouTube */
+.site-ic{margin-left:0!important;align-content:center;gap:2px;color:var(--sky-deep);text-decoration:none;font-family:var(--display);font-weight:800;font-size:.72rem;line-height:1;letter-spacing:.03em}
+.yt-head.site-ic{font-size:.62rem}
 /* donate page */
 .give-wrap{grid-template-columns:1.2fr 1fr!important;gap:64px!important;align-items:start!important}
 .give-hero h1{font-size:clamp(2rem,4.4vw,3rem)}
@@ -418,6 +422,7 @@ footer a{color:var(--sky-deep)}
       </ul>
     </nav>
     <a class="yt yt-head" href="https://www.youtube.com/@internationalconsultingnet7527" target="_blank" rel="noopener" aria-label="SVWB on YouTube" title="SVWB on YouTube"><svg viewBox="0 0 28 20" width="32" height="23" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#FFFFFF"/></svg></a>
+    <a class="yt yt-head site-ic" href="https://publish.illinois.edu/icon-uiuc/" target="_blank" rel="noopener" aria-label="ICON website, UIUC Chapter (opens in a new tab)" title="ICON website, UIUC Chapter"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span aria-hidden="true">ICON</span></a>
   </div>
 </header>
 
@@ -431,10 +436,10 @@ footer a{color:var(--sky-deep)}
       <div class="stack" style="gap:22px;align-items:center">
         <span class="rule" aria-hidden="true"></span>
         <h1 class="slogan"><span class="big">TALENT</span> has no borders,<br>Neither do <span class="big">WE</span>!</h1>
-        <p class="lede">Students, companies, and mentors building real projects together.</p>
+        <p class="lede">Students, companies, and project managers building real projects together.</p>
         <div class="row" style="justify-content:center">
           <a class="btn primary" href="#students">Join as a student</a>
-          <a class="btn ghost" href="#mentors">Apply to be a mentor</a>
+          <a class="btn ghost" href="#mentors">Apply to be a project manager</a>
           <a class="btn ghost" href="#partners">Partner with us</a>
         </div>
         <div class="pillars"><span>Connect</span><span>Innovate</span><span>Launch</span></div>
@@ -444,12 +449,13 @@ footer a{color:var(--sky-deep)}
 
   <section class="impact" aria-labelledby="impact-head" style="padding-bottom:40px">
     <div class="wrap">
-      <div class="impact-head"><span class="eyebrow" id="impact-head">Across our global conferences</span></div>
+      <div class="impact-head"><span class="eyebrow" id="impact-head">Snapshot of Silicon Valley Without Borders</span></div>
       <div class="impact-row">
-        <div class="impact-item"><span class="num" data-count="488">488</span><span class="lbl">Students</span></div>
+        <div class="impact-item"><span class="num" data-count="1530">1,530</span><span class="lbl">Students total</span></div>
+        <div class="impact-item"><span class="num" data-count="510">510</span><span class="lbl">Students at conferences</span></div>
+        <div class="impact-item"><span class="num" data-count="44">44</span><span class="lbl">Universities</span></div>
+        <div class="impact-item"><span class="num" data-count="88">88</span><span class="lbl">Projects</span></div>
         <div class="impact-item"><span class="num" data-count="7">7</span><span class="lbl">Countries + Cities</span></div>
-        <div class="impact-item"><span class="num" data-count="41">41</span><span class="lbl">Universities</span></div>
-        <div class="impact-item"><span class="num" data-count="53">53</span><span class="lbl">Projects</span></div>
       </div>
       <p class="impact-note">Israel · Singapore · Silicon Valley · Stockholm · Chicago · Ulsan · New York</p>
     </div>
@@ -457,11 +463,11 @@ footer a{color:var(--sky-deep)}
 
   <section id="about">
     <div class="wrap stack" style="gap:36px">
-      <div class="sec-head"><div class="stack" style="gap:8px"><span class="eyebrow">About us</span><h2>Students + companies + mentors, on real projects</h2><p class="lede" style="margin:0"><strong>Formerly the International Consulting Network (ICON).</strong> We rebranded as Silicon Valley Without Borders in 2025, after running conferences around the world since 2013.</p></div></div>
+      <div class="sec-head"><div class="stack" style="gap:8px"><span class="eyebrow">About us</span><h2>Students + companies + project managers, on real projects</h2><p class="lede" style="margin:0"><strong>Formerly the International Consulting Network (ICON).</strong> We rebranded as Silicon Valley Without Borders in 2025, after running conferences around the world since 2013.</p></div></div>
       <div class="grid3">
         <div class="tile">
           <div class="art"><svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="30" cy="40" r="14" style="fill:var(--a-sky)"/><circle cx="90" cy="20" r="11" style="fill:var(--a-cream)"/><circle cx="90" cy="60" r="11" fill="#C9A24D"/><path d="M43 34l36-12M43 46l36 12" stroke-width="3" stroke-linecap="round" style="stroke:var(--a-cream)"/></svg></div>
-          <h3>Connect</h3><p>Mentors, alumni, partners</p>
+          <h3>Connect</h3><p>Project managers, alumni, partners</p>
         </div>
         <div class="tile">
           <div class="art"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M60 10a22 22 0 0 0-13 40v8h26v-8a22 22 0 0 0-13-40z" style="fill:var(--a-sky)"/><rect x="49" y="62" width="22" height="6" rx="3" style="fill:var(--a-cream)"/><path d="M22 32h12M86 32h12M30 12l8 8M90 12l-8 8" stroke="#C9A24D" stroke-width="3" stroke-linecap="round"/></svg></div>
@@ -552,7 +558,7 @@ footer a{color:var(--sky-deep)}
       </a>
       <a class="cta" href="#mentors">
         <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="26" cy="22" r="10" style="fill:var(--a-cream)"/><path d="M8 54c1-11 8-18 18-18s17 7 18 18z" style="fill:var(--a-sky)"/><path d="M50 10l3 6 6.5 1-4.7 4.6 1.1 6.4L50 25l-5.9 3 1.1-6.4-4.7-4.6 6.5-1z" fill="#C9A24D"/></svg>
-        <span class="stack" style="gap:4px"><span class="eyebrow">Mentors</span><strong>Apply to be a mentor</strong></span>
+        <span class="stack" style="gap:4px"><span class="eyebrow">Project managers</span><strong>Apply to be a project manager</strong></span>
         <span class="go" aria-hidden="true">→</span>
       </a>
       <a class="cta" href="#partners">
@@ -614,7 +620,7 @@ footer a{color:var(--sky-deep)}
         <div class="why-panel" data-panel="us" hidden>
           <span class="eyebrow">Why US</span>
           <p class="why-lead">Real projects, real companies, real support.</p>
-          <ul class="check"><li>Work with partner companies on actual problems</li><li>A mentor guides your team the whole way</li><li>A network of students, alumni, and recruiters</li></ul>
+          <ul class="check"><li>Work with partner companies on actual problems</li><li>A project manager guides your team the whole way</li><li>A network of students, alumni, and recruiters</li></ul>
         </div>
         <div class="why-panel" data-panel="now" hidden>
           <span class="eyebrow">Why NOW</span>
@@ -637,7 +643,7 @@ footer a{color:var(--sky-deep)}
       <ol class="steps">
         <li><h3>Register</h3><p>Fill out the form with your college, major, interests, and skills.</p></li>
         <li><h3>Get matched</h3><p>We place you on a project team based on the sector and skills you pick.</p></li>
-        <li><h3>Build with a mentor</h3><p>Work with a partner company, guided by an industry mentor.</p></li>
+        <li><h3>Build with a project manager</h3><p>Work with a partner company, guided by an industry project manager.</p></li>
         <li><h3>Show your work</h3><p>Finished projects can be featured, and you can join the talent pool.</p></li>
       </ol>
     </div>
@@ -663,7 +669,7 @@ footer a{color:var(--sky-deep)}
         <h2>What you get</h2>
         <ul class="check">
           <li>Real project experience with partner companies</li>
-          <li>Mentorship from people working in the field</li>
+          <li>Guidance from project managers working in the field</li>
           <li>A portfolio piece you can talk about in interviews</li>
           <li>Optional spot in our talent pool, shared only with approved recruiters</li>
           <li>A community of students from many schools and backgrounds</li>
@@ -684,16 +690,16 @@ footer a{color:var(--sky-deep)}
   <section>
     <div class="wrap stack">
       <h2>Questions</h2>
-      <details><summary>Do I need experience?</summary><p>No. Teams mix experience levels, and mentors help you learn as you go.</p></details>
+      <details><summary>Do I need experience?</summary><p>No. Teams mix experience levels, and project managers help you learn as you go.</p></details>
       <details><summary>How much time does it take?</summary><p>[Add your expected weekly time commitment here.]</p></details>
       <details><summary>Who sees my information?</summary><p>Only SVWB staff. Any numbers we share publicly are anonymous group totals. Recruiters see your profile only if you join the talent pool.</p></details>
     </div>
   </section>
   <section class="band" id="mentors">
     <div class="wrap stack" style="gap:20px">
-      <div class="sec-head"><div class="stack" style="gap:8px"><span class="eyebrow">Mentors</span><h2>Share what you know</h2></div></div>
+      <div class="sec-head"><div class="stack" style="gap:8px"><span class="eyebrow">Project managers</span><h2>Share what you know</h2></div></div>
       <div class="card sf-card" id="mentor-form">
-        <div class="card-top"><div class="stack" style="gap:4px"><h3>Become a mentor</h3><p>Guide a student team through a real project, a few hours a month. Tell us who you are and we'll follow up by email.</p></div><span class="access public">Mentors</span></div>
+        <div class="card-top"><div class="stack" style="gap:4px"><h3>Become a project manager</h3><p>Guide a student team through a real project, a few hours a month. Tell us who you are and we'll follow up by email.</p></div><span class="access public">Project managers</span></div>
         <form class="sf-form" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&amp;orgId=00Dfj00000kkucb" method="POST">
           <input type="hidden" name="oid" value="00Dfj00000kkucb">
           <input type="hidden" name="retURL" value="https://rias08.github.io/svwb-website/#thanks">
@@ -706,7 +712,7 @@ footer a{color:var(--sky-deep)}
             <label class="sf-field"><span>Country</span><select id="mt_country" name="country_code" autocomplete="country"><option value="">Select a country</option></select></label>
             <label class="sf-field" id="mt_state_wrap" hidden><span>State / province</span><select id="mt_state" name="state_code"><option value="">Select one</option></select></label>
           </div>
-          <div class="row" style="gap:12px;align-items:center"><button class="btn primary" type="submit" name="submit">Apply to mentor</button><span class="note">Sent securely to SVWB's Salesforce.</span></div>
+          <div class="row" style="gap:12px;align-items:center"><button class="btn primary" type="submit" name="submit">Apply to be a project manager</button><span class="note">Sent securely to SVWB's Salesforce.</span></div>
         </form>
       </div>
     </div>
@@ -729,7 +735,7 @@ footer a{color:var(--sky-deep)}
   <section>
     <div class="wrap grid3">
       <div class="panel stack"><h3>Fresh perspective</h3><p>Motivated students from many backgrounds bring new ideas to your problem.</p></div>
-      <div class="panel stack"><h3>Guided process</h3><p>Every team works with a mentor, from scoping through delivery.</p></div>
+      <div class="panel stack"><h3>Guided process</h3><p>Every team works with a project manager, from scoping through delivery.</p></div>
       <div class="panel stack"><h3>Early access to talent</h3><p>Meet students who have already proven themselves on your project.</p></div>
     </div>
   </section>
@@ -739,7 +745,7 @@ footer a{color:var(--sky-deep)}
       <ol class="steps">
         <li><h3>Reach out</h3><p>Send a short project idea through the form or by email.</p></li>
         <li><h3>Scope it together</h3><p>We agree on goals, timeline, and what you'll receive.</p></li>
-        <li><h3>Team gets to work</h3><p>A student team and mentor build it, with check-ins along the way.</p></li>
+        <li><h3>Team gets to work</h3><p>A student team and project manager build it, with check-ins along the way.</p></li>
         <li><h3>Delivery and feedback</h3><p>You receive the final work and share a short rating of the team.</p></li>
       </ol>
     </div>
@@ -919,7 +925,7 @@ footer a{color:var(--sky-deep)}
       <h2>What your gift supports</h2>
       <div class="grid4">
         <div class="tile"><div class="art"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="16" y="16" width="88" height="50" rx="8" stroke-width="3" style="fill:var(--a-panel);stroke:var(--a-sky)"/><path d="M30 52l16-16 12 10 20-22 12 10" fill="none" stroke="#C9A24D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Student projects</h3><p>Tools, data, and software teams need</p></div>
-        <div class="tile"><div class="art"><svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="44" cy="30" r="12" style="fill:var(--a-cream)"/><circle cx="78" cy="34" r="10" style="fill:var(--a-sky)"/><path d="M22 70c2-14 12-22 22-22s20 8 22 22zM60 70c2-11 10-18 18-18s16 7 18 18z" fill="#C9A24D"/></svg></div><h3>Mentorship</h3><p>Connecting students with industry mentors</p></div>
+        <div class="tile"><div class="art"><svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="44" cy="30" r="12" style="fill:var(--a-cream)"/><circle cx="78" cy="34" r="10" style="fill:var(--a-sky)"/><path d="M22 70c2-14 12-22 22-22s20 8 22 22zM60 70c2-11 10-18 18-18s16 7 18 18z" fill="#C9A24D"/></svg></div><h3>Project management</h3><p>Connecting students with industry project managers</p></div>
         <div class="tile"><div class="art"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="20" y="20" width="80" height="44" rx="6" style="fill:var(--a-sky)"/><path d="M20 32h80" stroke-width="4" style="stroke:var(--a-cream)"/><circle cx="40" cy="48" r="6" fill="#C9A24D"/><circle cx="60" cy="48" r="6" style="fill:var(--a-panel)"/><circle cx="80" cy="48" r="6" fill="#C9A24D"/></svg></div><h3>Events</h3><p>Workshops, hackathons, and showcases</p></div>
         <div class="tile"><div class="art"><svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="60" cy="40" r="28" stroke-width="3" style="fill:var(--a-panel);stroke:var(--a-cream)"/><ellipse cx="60" cy="40" rx="12" ry="28" fill="none" stroke-width="2.5" style="stroke:var(--a-sky)"/><path d="M32 40h56" stroke-width="2.5" style="stroke:var(--a-sky)"/><path d="M24 58c20 10 56 6 74-22" fill="none" stroke="#C9A24D" stroke-width="4" stroke-linecap="round"/></svg></div><h3>Access for all</h3><p>Opening doors for students from every background</p></div>
       </div>
@@ -936,7 +942,7 @@ footer a{color:var(--sky-deep)}
       </div>
       <div class="give-faq">
         <h2>Frequently asked questions</h2>
-        <details><summary>How will my gift be used?</summary><p>It supports student projects, mentorship, events, and access for students from every background.</p></details>
+        <details><summary>How will my gift be used?</summary><p>It supports student projects, project management, events, and access for students from every background.</p></details>
         <details><summary>Is my donation secure?</summary><p>You'll pay on our donation provider's own checkout page. This website never asks for or stores your card details.</p></details>
         <details><summary>Is my donation tax-deductible?</summary><p>We'll post our tax status and EIN here before we start accepting donations. <span class="wip">coming soon</span></p></details>
         <details><summary>Do I get a receipt?</summary><p>Receipt details will be posted here before we start accepting donations. <span class="wip">coming soon</span></p></details>
@@ -956,12 +962,13 @@ footer a{color:var(--sky-deep)}
     <nav class="foot-links" aria-label="Footer">
       <a href="#students">Students</a>
       <a href="#partners">Partners</a>
-      <a href="#mentors">Become a mentor</a>
+      <a href="#mentors">Become a project manager</a>
       <a href="#recruiting">Recruiting</a>
       <a href="#dashboard">Impact data</a>
       <a href="#donate">Donate</a>
     </nav>
     <a class="yt" href="https://www.youtube.com/@internationalconsultingnet7527" target="_blank" rel="noopener" aria-label="SVWB on YouTube" title="SVWB on YouTube"><svg viewBox="0 0 28 20" width="44" height="32" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" style="fill:var(--a-panel)"/></svg></a>
+    <a class="yt site-ic" href="https://publish.illinois.edu/icon-uiuc/" target="_blank" rel="noopener" aria-label="ICON website, UIUC Chapter (opens in a new tab)" title="ICON website, UIUC Chapter"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span aria-hidden="true">ICON</span></a>
   </div>
   <div class="wrap foot-legal">
     <span>© <span id="year">2026</span> Silicon Valley Without Borders. A nonprofit organization.</span>
@@ -1000,15 +1007,15 @@ const FORMS = {
 };
 /* Videos, newest first. Add a YouTube link to each "url" when ready. */
 const VIDEOS = [
-  { title: "New York: 2019", url: "https://youtu.be/hyYJ3cl7lAc?si=naj4m71iIhqSozk9" },
-  { title: "South Korea: 2019", url: "https://youtu.be/iu3Funrdx7I?si=ihKmMHp5HKvAVeVj" },
-  { title: "Belo Horizonte: 2018", url: "https://youtu.be/wF6d0PpNvWE?si=ETOyMYCTudJgVZft" },
-  { title: "Shanghai: 2017", url: "https://youtu.be/SYwVMtYDmxk?si=AtYqWo1U9NBhp9kP" },
-  { title: "New York: 2016", url: "https://youtu.be/PTx-h8aJVK0?si=utEP8XpqayDymjzM" },
-  { title: "South Korea: 2016", url: "https://youtu.be/x-JeDasqfUM?si=BgJB-adAPk0Hni3Y" },
-  { title: "Stockholm: 2015", url: "https://youtu.be/Une8bVG4xeo?si=9PxOv-twWE7DZjVx" },
-  { title: "San Francisco: 2014", url: "https://youtu.be/8BsDK-BpMq4?si=UVqI9UfeFHTSjLln" },
-  { title: "Israel: 2013", url: "https://youtu.be/qPoIODC7BAU?si=pAdMm6fYhQGY8X06" },
+  { title: "New York", url: "https://youtu.be/hyYJ3cl7lAc?si=naj4m71iIhqSozk9" },
+  { title: "South Korea", url: "https://youtu.be/iu3Funrdx7I?si=ihKmMHp5HKvAVeVj" },
+  { title: "Belo Horizonte", url: "https://youtu.be/wF6d0PpNvWE?si=ETOyMYCTudJgVZft" },
+  { title: "Shanghai", url: "https://youtu.be/SYwVMtYDmxk?si=AtYqWo1U9NBhp9kP" },
+  { title: "New York", url: "https://youtu.be/PTx-h8aJVK0?si=utEP8XpqayDymjzM" },
+  { title: "South Korea", url: "https://youtu.be/x-JeDasqfUM?si=BgJB-adAPk0Hni3Y" },
+  { title: "Stockholm", url: "https://youtu.be/Une8bVG4xeo?si=9PxOv-twWE7DZjVx" },
+  { title: "San Francisco", url: "https://youtu.be/8BsDK-BpMq4?si=UVqI9UfeFHTSjLln" },
+  { title: "Israel", url: "https://youtu.be/qPoIODC7BAU?si=pAdMm6fYhQGY8X06" },
 ];
 
 /* forms */
@@ -1150,7 +1157,7 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObse
     if (!e.isIntersecting) return;
     io.unobserve(e.target);
     const el = e.target, end = +el.dataset.count, t0 = performance.now();
-    const tick = t => { const k = Math.min(1, (t - t0) / 1200); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(tick); };
+    const tick = t => { const k = Math.min(1, (t - t0) / 1200); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))).toLocaleString("en-US"); if (k < 1) requestAnimationFrame(tick); };
     requestAnimationFrame(tick);
   }), { threshold: .6 });
   document.querySelectorAll("[data-count]").forEach(el => { el.textContent = "0"; io.observe(el); });
